@@ -2,9 +2,9 @@
 
 **Reach out to me:** [sarwadnyamahajan5@gmail.com](mailto:your.email@gmail.com)
 
-- 🎓 Final-year Computer Engineering student, building agentic AI systems, computer vision pipelines, and embedded robotics.
-- 🚀 Entrepreneurship Head @ SIEC · Google Student Ambassador · Perplexity Campus Partner · GDG Marketing Head
-- 🧠 Deep interest in multi-agent LLM architectures, fraud/anomaly detection, and DIY hardware (ESP32 robotics).
+- 🎓 Final-year Computer Engineering student, building agentic AI systems, computer vision pipelines, and Training Models
+- 🚀 Entrepreneurship Head @ Startup Innovation & Entrepreneurship Council · Google Student Ambassador · Perplexity Campus Partner 
+- 🤖 Focused on multi-agent LLM architectures and deep learning — adversarial reasoning, fraud/anomaly detection, and production-grade pipelines from hackathon prototypes, built with LangGraph, FastAPI, PyTorch, and TensorFlow.
 - 📈 Actively hunting remote ML/AI/CV roles internationally.
 
 ---
